@@ -1,0 +1,10 @@
+*.sqlite*
+*.db*
+*.json
+!seed.json
+*.html
+*.zip
+.env*
+.DS_Store
+__pycache__/
+node_modules/
